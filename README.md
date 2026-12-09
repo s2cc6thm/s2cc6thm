@@ -25,10 +25,8 @@
 
 ## 社交
 
-| 平台 | |
-| --- | --- |
-| GitHub | [s2cc6thm](https://github.com/s2cc6thm) |
-| X | [@s2cc6thm](https://x.com/s2cc6thm) |
-| Blog | [blog.sixone.top](https://blog.sixone.top) · [RSS](https://blog.sixone.top/rss.php) |
+- **GitHub** —— [s2cc6thm](https://github.com/s2cc6thm)
+- **X** —— [@s2cc6thm](https://x.com/s2cc6thm)
+- **Blog** —— [blog.sixone.top](https://blog.sixone.top) · [RSS](https://blog.sixone.top/rss.php)
 
-<sub>📮 有事去博客留言，或者在 X 上喊我。</sub>
+📮 有事去博客留言，或者到 X 上喊我。
