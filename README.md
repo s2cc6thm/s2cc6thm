@@ -1,6 +1,10 @@
 # Hi there 👋 ![visitors](https://komarev.com/ghpvc/?username=s2cc6thm&label=visitors&color=166534&style=flat-square)
 
-🔩 小硬件设计 / 🏭 生产成本控制 / 🧑‍💻 vibecoding 一些轮子 / 📚 历史故事 / 📍 陕西西安
+🔩 小硬件设计<br>
+🏭 生产成本控制<br>
+🧑‍💻 vibecoding 一些轮子<br>
+📚 历史故事<br>
+📍 陕西西安
 
 ## 关于我
 
@@ -11,12 +15,6 @@
 - 🧑‍💻 **vibecoding**：用 AI 把重复的活做成工具。PHP 用得最多，偶尔写 TypeScript。
 - ✍️ **写字**：折腾记录和碎念都放在 [陸六壹小屋](https://blog.sixone.top)，也可以只看 [RSS](https://blog.sixone.top/rss.php)。
 - 📚 **读书**：偏爱历史故事。
-
-## 精选项目
-
-- [**aggregate-login**](https://github.com/s2cc6thm/aggregate-login)：PHP 社会化账号聚合登录系统。对外只有一套统一 OAuth 接口，内部 18 个平台适配器，自带用户中心与管理后台。
-- [**c_login_qq_api**](https://github.com/s2cc6thm/c_login_qq_api)：多站共用的快捷登录中转。部署一次，各站站长自助创建应用，不必重复申请；带完整用户体系与套餐管理，可以直接对外提供服务。
-- [**pi-btw**](https://github.com/s2cc6thm/pi-btw)：pi 的一条斜杠命令 —— 把关于当前会话的问题丢到只读侧信道去问，答案看完即弃，不占上下文。MIT License。
 
 ## 自建的东西
 
