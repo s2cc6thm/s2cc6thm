@@ -2,6 +2,8 @@
 
 👀 <img src="https://komarev.com/ghpvc/?username=s2cc6thm&label=VIEWS&labelColor=16181b&color=b4411f&style=flat-square" alt="访客数" height="20" align="middle">
 
+---
+
 🔩 小硬件设计<br>
 🏭 生产成本控制<br>
 🧑‍💻 vibecoding 一些轮子<br>
