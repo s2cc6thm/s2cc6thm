@@ -1,4 +1,5 @@
-# Hi there 👋 Im 陸六壹:)![visitors](https://komarev.com/ghpvc/?username=s2cc6thm&label=visitors&color=166534&style=flat-square)
+# Hi there 👋 Im 陸六壹:)![visitors]
+(https://komarev.com/ghpvc/?username=s2cc6thm&label=visitors&color=166534&style=flat-square)
 
 🔩 小硬件设计<br>
 🏭 生产成本控制<br>
