@@ -1,29 +1,34 @@
-<p align="center">
-  <a href="https://blog.sixone.top">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s2cc6thm/s2cc6thm/main/assets/header-dark.svg">
-      <img src="https://raw.githubusercontent.com/s2cc6thm/s2cc6thm/main/assets/header-light.svg" alt="陸六壹 / SixOne —— blog.sixone.top" width="100%">
-    </picture>
-  </a>
-</p>
+# Hi there 👋 ![visitors](https://komarev.com/ghpvc/?username=s2cc6thm&label=visitors&color=166534&style=flat-square)
 
-### 在做的事
+🔩 小硬件设计 / 🏭 生产成本控制 / 🧑‍💻 vibecoding 一些轮子 / 📚 历史故事 / 📍 陕西西安
 
-<a href="https://github.com/s2cc6thm/aggregate-login"><b>aggregate-login</b></a> · <code>PHP</code> <code>OAuth</code><br>
-社会化账号聚合登录 —— 统一 OAuth 接口、用户中心、管理后台，内置 18 个平台适配器。
+## 关于我
 
-<a href="https://github.com/s2cc6thm/c_login_qq_api"><b>c_login_qq_api</b></a> · <code>PHP</code> <code>多租户</code><br>
-多站共用的快捷登录中转：部署一次，站長自助开应用，省掉重复申请；自带用户体系与套餐管理。
+白天在项目管理与生产成本控制里打转，业余时间设计点小硬件、写点脚手架。
 
-<a href="https://github.com/s2cc6thm/pi-btw"><b>pi-btw</b></a> · <code>TypeScript</code> <code>CLI</code><br>
-pi 的一条斜杠命令：把当前会话的问题问到只读侧信道，看完即弃，不进上下文。
+- ⚡ **电气与控制**：专业方向。喜欢把控制逻辑落到能真正跑起来的板子和系统上。
+- 🏭 **生产成本控制**：本职。管成本、管技术、管进度，把流程里靠人肉的部分一点点挤出去。
+- 🧑‍💻 **vibecoding**：用 AI 把重复的活做成工具。PHP 用得最多，偶尔写 TypeScript。
+- ✍️ **写字**：折腾记录和碎念都放在 [陸六壹小屋](https://blog.sixone.top)，也可以只看 [RSS](https://blog.sixone.top/rss.php)。
+- 📚 **读书**：偏爱历史故事。
 
----
+## 精选项目
 
-### 关注
+- [**aggregate-login**](https://github.com/s2cc6thm/aggregate-login)：PHP 社会化账号聚合登录系统。对外只有一套统一 OAuth 接口，内部 18 个平台适配器，自带用户中心与管理后台。
+- [**c_login_qq_api**](https://github.com/s2cc6thm/c_login_qq_api)：多站共用的快捷登录中转。部署一次，各站站长自助创建应用，不必重复申请；带完整用户体系与套餐管理，可以直接对外提供服务。
+- [**pi-btw**](https://github.com/s2cc6thm/pi-btw)：pi 的一条斜杠命令 —— 把关于当前会话的问题丢到只读侧信道去问，答案看完即弃，不占上下文。MIT License。
 
-- **登录与身份体系** —— OAuth、账号聚合、多站复用
-- **能运营的东西** —— 把手工流程改造成可以对外提供服务的系统
-- **写得少一点** —— 能用一条命令解决的，不写第三遍
+## 自建的东西
 
-<sub>折腾记录都写在 <a href="https://blog.sixone.top">blog.sixone.top</a></sub>
+- [**blog.sixone.top**](https://blog.sixone.top)：陸六壹小屋。随笔、折腾记录、相册与时间线。
+- [**pan.sixone.top**](https://pan.sixone.top)：自用网盘，OpenList 挂载。
+
+## 社交
+
+| 平台 | |
+| --- | --- |
+| GitHub | [s2cc6thm](https://github.com/s2cc6thm) |
+| X | [@s2cc6thm](https://x.com/s2cc6thm) |
+| Blog | [blog.sixone.top](https://blog.sixone.top) · [RSS](https://blog.sixone.top/rss.php) |
+
+<sub>📮 有事去博客留言，或者在 X 上喊我。</sub>
