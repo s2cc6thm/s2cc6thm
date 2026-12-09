@@ -1,34 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="陸六壹 / SixOne">
-  <defs>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#0b1210" stroke-opacity="0.05" stroke-width="1"/>
-    </pattern>
-    <radialGradient id="glow" cx="0.85" cy="1.1" r="0.9">
-      <stop offset="0%" stop-color="#166534" stop-opacity="0.08"/>
-      <stop offset="55%" stop-color="#166534" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#166534" stop-opacity="0"/>
-    </radialGradient>
-    <style>
-      .mono { font-family: 'JetBrains Mono','SF Mono',Consolas,monospace; }
-      .sans { font-family: 'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif; }
-      .caret { animation: blink 1.1s step-end infinite; }
-      @keyframes blink { 0%,55% { opacity: 1 } 56%,100% { opacity: 0 } }
-      @media (prefers-reduced-motion: reduce) { .caret { animation: none } }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="陸六壹 / SixOne — 硬件设计 · 软件优化 · 系统成本控制">
+  <style>
+    .serif { font-family: 'Songti SC','Noto Serif SC','Source Han Serif SC',SimSun,Georgia,serif; }
+    .mono { font-family: 'JetBrains Mono',Consolas,'Courier New',monospace; }
+  </style>
+  <rect width="1000" height="260" fill="#f5f2ea"/>
+  <rect x="16.5" y="16.5" width="967" height="227" fill="none" stroke="#1a1c1f" stroke-opacity="0.22"/>
 
-  <rect width="1280" height="300" fill="#fbfdfb"/>
-  <rect width="1280" height="300" fill="url(#grid)"/>
-  <rect width="1280" height="300" fill="url(#glow)"/>
+  <g fill="none" stroke="#1a1c1f" stroke-opacity="0.45" stroke-width="1.6">
+    <path d="M16.5 30.5V16.5h14"/>
+    <path d="M969.5 30.5V16.5h-14"/>
+    <path d="M16.5 229.5v14h14"/>
+    <path d="M969.5 229.5v14h-14"/>
+  </g>
 
-  <rect x="88" y="88" width="26" height="2" fill="#166534"/>
-  <text class="mono" x="126" y="94" font-size="14" letter-spacing="4.2" fill="#6e7781">SIXONE / 陸六壹</text>
+  <text class="serif" x="56" y="92" font-size="54" fill="#1a1c1f" letter-spacing="2">陸六壹</text>
+  <text class="mono" x="240" y="90" font-size="17" letter-spacing="5.4" fill="#1a1c1f" fill-opacity="0.50">SIXONE</text>
 
-  <text class="sans" x="88" y="182" font-size="56" font-weight="700" fill="#101915" letter-spacing="1">把重复的事做成系统</text>
-  <rect class="caret" x="604" y="139" width="19" height="51" fill="#166534"/>
+  <text class="serif" x="56" y="142" font-size="27" letter-spacing="1.5" fill="#1a1c1f" fill-opacity="0.90">把重复的事做成系统</text>
 
-  <text class="sans" x="90" y="226" font-size="19" fill="#57606a" letter-spacing="0.4">PHP / TypeScript　·　登录与身份体系　·　多站复用</text>
+  <g fill="none" stroke="#1a1c1f" stroke-opacity="0.45">
+    <path d="M56 162v30"/>
+    <path d="M300 162v30"/>
+    <path d="M67 178h222"/>
+  </g>
+  <path d="M56 178l11-4.2v8.4z" fill="#1a1c1f" fill-opacity="0.50"/>
+  <path d="M300 178l-11-4.2v8.4z" fill="#1a1c1f" fill-opacity="0.50"/>
 
-  <text class="mono" x="1192" y="226" font-size="18" fill="#166534" text-anchor="end" letter-spacing="0.6">blog.sixone.top ↗</text>
-  <rect x="88" y="266" width="1104" height="1" fill="#0b1210" fill-opacity="0.08"/>
+  <text class="mono" x="56" y="214" font-size="11.5" letter-spacing="1.1" fill="#1a1c1f" fill-opacity="0.45">硬件设计 · 软件优化 · 系统成本控制</text>
+
+  <g>
+    <rect x="580.5" y="85.5" width="362" height="93" fill="none" stroke="#1a1c1f" stroke-opacity="0.30"/>
+    <path d="M580.5 116.5h362M580.5 147.5h362M652.5 85.5v93" stroke="#1a1c1f" stroke-opacity="0.22" fill="none"/>
+    <g class="mono" font-size="10.5" letter-spacing="1.4" fill="#1a1c1f" fill-opacity="0.45">
+      <text x="594" y="106">STACK</text>
+      <text x="594" y="137">SITE</text>
+      <text x="594" y="168">BASE</text>
+    </g>
+    <g class="mono" font-size="13.5" fill="#1a1c1f" fill-opacity="0.90">
+      <text x="666" y="106">PHP · TypeScript</text>
+      <text x="666" y="137">blog.sixone.top</text>
+      <text x="666" y="168">硬件 / 软件 / 成本</text>
+    </g>
+  </g>
+
+  <text class="mono" x="928" y="214" font-size="11.5" text-anchor="end" letter-spacing="2.4" fill="#b4411f" fill-opacity="0.85">NO. 0616</text>
 </svg>
